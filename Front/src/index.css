@@ -1,0 +1,25 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+:root{
+  --primary-color: #2563eb;
+  --secondary-color: #1e293b;
+  --text-color: #ffffff;
+}
+:root[data-theme="dark"]{
+  --primary-color: #2563eb;
+  --secondary-color: #1e293b;
+  --text-color: #000000;
+}
+
+h1{
+  background-color: var(--primary-color);
+  color: var(--text-color); 
+}
+button{
+  background-color: var(--primary-color);
+  color: var(--text-color); 
+}
+
